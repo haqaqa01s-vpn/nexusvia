@@ -33,7 +33,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;
-    --text-h: #f3f4f6;
+    --text-h: #1a1b1d;
     --bg: #16171d;
     --border: #2e303a;
     --code-bg: #1f2028;
@@ -157,8 +157,7 @@ code {
 }
 
 #app {
-  width: 1126px;
-  max-width: 100%;
+  width: 100%;
   margin: 0 auto;
   text-align: center;
   border-inline: 1px solid var(--border);
@@ -293,4 +292,8 @@ code {
     right: 0;
     border-right-color: var(--border);
   }
+}
+
+#devframes-dock-container {
+  display: none !important;
 }
