@@ -69,11 +69,13 @@ function handleMulaiBelajar() {
     <main class="main-content">
       <section class="intro-section">
         <h1 class="section-heading">Tentang web &amp; materi</h1>
-        <p class="intro-text">
-          Penjelasan singkat mengenai tujuan website ini dan ringkasan isi materi Path dan
-          Konektivitas pada graf (konsep dasar perjalanan, rute khusus Euler &amp; Hamilton,
-          konektivitas tak berarah &amp; berarah, beserta contoh soal/pembahasannya).
-        </p>
+        <center>
+          <p class="intro-text">
+            Penjelasan singkat mengenai tujuan website ini dan ringkasan isi materi Path dan
+            Konektivitas pada graf (konsep dasar perjalanan, rute khusus Euler &amp; Hamilton,
+            konektivitas tak berarah &amp; berarah, beserta contoh soal/pembahasannya).
+          </p>
+        </center>
         <button type="button" class="btn-mulai" @click="handleMulaiBelajar">
           Mulai Belajar &rarr;
         </button>
